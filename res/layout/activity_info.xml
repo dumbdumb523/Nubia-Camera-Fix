@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NubiaCameraFix · LSPosed 模块"
+            android:textColor="@color/text"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="2dp"
+            android:text="NubiaCameraFix 在 SystemUI 进程里监听前置摄像头：前摄被占用时，写入系统原生的 front_camera_work，让 SystemUI 自己显示屏下镜头黑圈。它不依赖前台服务，也不会因为关掉那个 App 而失效。"
+            android:textColor="@color/muted"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="启用步骤"
+            android:textColor="@color/accent"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="3dp"
+            android:text="1. 安装这个 APK。\n2. 打开 LSPosed → 模块 → 启用“NubiaCameraFix”。\n3. 作用域勾选“系统界面（com.android.systemui）”。\n4. 重启手机，或至少重启 SystemUI。\n5. 打开 LSPosed 日志，确认没有 NubiaCameraFix 的报错。"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
